@@ -1,9 +1,13 @@
 ## Docker Commands
 
 `docker images`
+
 `docker ps`
+
 `docker build -t piotrkowalski93/platformsservice:latest -f Dockerfile.Platforms .`
+
 `docker run -p 8080:80 platformsservice:latest`
+
 `docker kill 2866ed6b9182`
 
 ## K8s Commands
