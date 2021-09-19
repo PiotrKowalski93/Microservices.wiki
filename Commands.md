@@ -1,16 +1,30 @@
 ## Docker Commands
 
+***
+
+### General Commands
+
 `docker images`
 
 `docker ps`
+
+`docker kill`
+
+### Platforms Service
 
 `docker build -t piotrkowalski93/platformsservice:latest -f Dockerfile.Platforms .`
 
 `docker run -p 8080:80 platformsservice:latest`
 
-`docker kill 2866ed6b9182`
+### Commands Service
+
+`docker build -t piotrkowalski93/commandsservice:latest -f Dockerfile.Commands .`
+
+`docker run -p 8090:80 piotrkowalski93/commandsservice:latest`
 
 ## K8s Commands
+
+***
 
 `kubectl apply -f .\platformsApi-deploy.yaml`
 
