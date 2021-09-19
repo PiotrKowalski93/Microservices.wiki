@@ -9,11 +9,15 @@
 ## K8s Commands
 
 `kubectl apply -f .\platformsApi-deploy.yaml`
+
 `kubectl apply -f .\platformsApi-np-srv.yaml`
 
 `kubectl get deployments`
+
 `kubectl get pods`
+
 `kubectl get services`
 
 `kubectl describe pod XXXXXX`
+
 `kubectl describe deployment XXXXX`
