@@ -43,3 +43,12 @@
 `kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.0.4/deploy/static/provider/cloud/deploy.yaml`
 
 `kubectl create secret generic mssql --from-literal=SA_PASSWORD="**********"`
+
+### EntityFramework Core commands
+
+***
+
+`dotnet tool install --global dotnet-ef`
+
+`dotnet ef migrations add InitialCreate`
+
