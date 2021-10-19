@@ -50,5 +50,5 @@
 
 `dotnet tool install --global dotnet-ef`
 
-`dotnet ef migrations add InitialCreate`
+`dotnet ef migrations add InitialCreate --project .\Platforms.Domain\ --startup-project .\Platforms.Api\`
 
